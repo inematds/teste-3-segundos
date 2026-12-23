@@ -49,7 +49,7 @@ git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
 python3 -m unittest
 python3 -m kit pronto
 ```
-Conferência: a última linha dos testes é `OK`, e a do segundo comando começa com `PRONTO`.
+Conferência: a última linha dos testes é `OK`, e a última linha do `kit pronto` começa com `PRONTO`.
 
 ### Passo 2: ver o que o estranho vê ⚙️
 ```bash

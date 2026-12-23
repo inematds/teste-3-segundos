@@ -52,7 +52,7 @@ git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
 python3 -m unittest
 python3 -m kit pronto
 ```
-Check that the last line of the tests is `OK` (all tests passed) and that the kit command’s output starts with `PRONTO` (READY).
+Check that the last line of the tests is `OK` (all tests passed) and that the last line of the kit command starts with `PRONTO` (READY).
 
 ### Step 2: See what the stranger sees ⚙️
 ```bash

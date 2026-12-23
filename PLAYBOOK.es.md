@@ -49,7 +49,7 @@ git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
 python3 -m unittest
 python3 -m kit pronto
 ```
-La última línea de las pruebas es `OK` (correcto) y la del segundo comando empieza con `PRONTO` (LISTO).
+La última línea de las pruebas es `OK` (correcto) y la última línea del segundo comando empieza con `PRONTO` (LISTO).
 
 ### Paso 2: ver lo que ve la persona desconocida ⚙️
 ```bash
