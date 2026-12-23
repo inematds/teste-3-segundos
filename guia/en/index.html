@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste dos 3 Segundos — can a stranger understand your content?</title>
+<meta name="description" content="You know what you meant when you made it. Before you post a video, cover image, ad, or page, find out what a stranger gets from it in 3 seconds. Free kit.">
+<meta property="og:title" content="Teste dos 3 Segundos: can a stranger understand your content?">
+<meta property="og:description" content="Find out before you post. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/teste-3-segundos/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/teste-3-segundos/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/teste-3-segundos/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/teste-3-segundos/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.scan [data-at]{opacity:.3;transition:opacity .45s,transform .45s}
+.scan [data-at].on{opacity:1}
+.scan img{display:block;width:100%;height:auto;border-radius:10px}
+.vd{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--mut);background:var(--card);border-radius:0 9px 9px 0;font-size:.95rem}
+.vd b{font:800 1rem Sora,sans-serif;margin-right:.35em}
+.vd.nao{border-color:#ef4444}.vd.sim{border-color:#10B981}
+.pg figure{margin:14px 0 0}.pg figure:first-child{margin-top:0}
+.im dl{margin:12px 0 0;display:grid;gap:8px}
+.im dl div{display:grid;grid-template-columns:8.5em 1fr;gap:10px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:9px}
+.im dt{font:700 .88rem Sora,sans-serif;color:var(--mut)}.im dd{margin:0;font-size:.95rem}
+.im .x{border-color:#ef4444}
+.vi .fita{position:relative}
+.vi .fita i{position:absolute;bottom:0;height:5px;width:33.34%;background:#FACC15;transform:scaleX(0);transform-origin:left;transition:transform 1s linear}
+.vi .fita i:nth-of-type(2){left:33.33%}.vi .fita i:nth-of-type(3){left:66.66%}
+.vi .fita i.on{transform:none}
+.vi .tp{display:flex;justify-content:space-between;margin:8px 0 0;font:700 .8rem Sora,sans-serif;color:var(--mut)}
+.tx .fr{margin:16px 0 0;padding:16px;border-radius:12px;background:#0c0c10;color:#fff;border:1px solid var(--line);font:800 1.25rem/1.25 Sora,sans-serif;text-align:center}
+.tx .fr:first-child{margin-top:0}
+.questao>.quem-img{max-width:560px;margin:4px 0 18px}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">⏱️ Teste dos 3 Segundos</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">4 formats</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Teste dos 3 Segundos</span> <span class="esp">Will a stranger get what you made?</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">You get what you made.</span> <span class="l">Will a stranger get it?</span> <span class="l"><em>Test before you publish.</em></span></span>
+</h1>
+<p class="lead">If people don’t get your ad, they move on without telling you why. With this kit, the AI plays the role of a stranger. It takes a 3-second look at your video, cover, flyer, or page. Then it tells you what it’s about and what was confusing. You can fix it before you publish.</p>
+</div>
+<figure class="f2"><img alt="Teste dos 3 Segundos banner. Will a stranger get what you made?" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and get started</a>
+<a class="btn ghost" href="#jeitos">See real tests</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The kit is free and requires no coding. You’ll need a computer.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Works with Codex or Claude Code. You only need one subscription.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>We tested 14 pieces we made. 6 failed.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="A hand about to press a stopwatch button next to a colorful flyer" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">In one sentence</p>
+<p class="frase"><strong>Before you publish, you find out if someone who’s never heard of you can understand your content in 3 seconds.</strong> Content is anything you share with the public. The kit tests four types:</p>
+<ul class="tres-j">
+<li>video: just the first 3 seconds;</li>
+<li>image: a cover, ad, or flyer;</li>
+<li>page: just what you see before scrolling;</li>
+<li>text: just the first sentence.</li>
+</ul>
+<p class="mut">You say what you meant to get across. The stranger isn’t told. At the end, the kit compares what you meant with what the stranger understood.</p>
+<p class="analogia"><b>Like in everyday life:</b> you tell a joke and have to explain it. It was funny to you because you already knew the punch line.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Who it is for</p>
+<h2>It’s for you if…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Shop owner at the counter holding a colorful flyer" class="quem-img" height="507" loading="lazy" src="../assets/quem-loja.jpg" width="760"/>
+<h3>You’re getting ready to print or advertise</h3>
+<p>Your flyer is ready, and the print shop doesn’t offer refunds. You want to know now if the offer is clear.</p>
+<p class="usa">Use the image test</p></article>
+<article class="pub"><img alt="Video creator with a phone on a tripod" class="quem-img" height="507" loading="lazy" src="../assets/quem-video.jpg" width="760"/>
+<h3>You post short videos</h3>
+<p>People stop watching right away. You want to know whether they lost interest or never understood what the video was about.</p>
+<p class="usa">Use the video test</p></article>
+<article class="pub"><img alt="Consultant in a home office with an open laptop" class="quem-img" height="507" loading="lazy" src="../assets/quem-site.jpg" width="760"/>
+<h3>You have a web page</h3>
+<p>People share the link, but nobody reaches out. You’ve read your own copy so many times that it’s hard to see what’s missing.</p>
+<p class="usa">Use the page test and the before-and-after comparison</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="The test steps shown on six cards" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">How it works</p>
+<h2>From a finished piece to a clearer version in 5 steps</h2>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Say what people should understand</h3></header>
+<div class="quem"><span class="tag">You</span><p>Submit the piece and write one sentence: "You can get a carrot cake delivered to your door."</p></div>
+<p class="porque"><span>Why</span> That sentence gives you something to compare the answers with. If you can't write it, the problem started before you made the piece.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Keep only what fits in 3 seconds</h3></header>
+<div class="quem"><span class="tag prog">The program</span><p>It trims the video, crops the top of the page, or keeps only the first sentence. It shrinks large images, making fine print harder to read.</p></div>
+<p class="porque"><span>Why</span> People decide whether an ad is worth a look before they read the fine print.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>A stranger takes a look and responds</h3></header>
+<div class="quem"><span class="tag ia">The AI</span><p>In a fresh chat, it says what the piece is about, who it's for, what they get, and what's confusing.</p></div>
+<p class="porque"><span>Why</span> The chat where you made the piece already has the answer. The stranger sees neither your sentence nor the file name.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Compare the two answers</h3></header>
+<div class="quem"><span class="tag ia">The AI</span><p>In another chat, it puts what you meant next to what the stranger understood. It tells you what came through and what got lost.</p></div>
+<p class="porque"><span>Why</span> Getting the topic right is only the first step. "It's something about cake" is different from "I can get a cake delivered to my door."</p>
+</article>
+<article class="passo">
+<header><span class="n">5</span><h3>Make a change and compare</h3></header>
+<div class="quem"><span class="tag">You</span><p>Change one thing: the headline, the image, or the order.</p></div><div class="quem"><span class="tag prog">The program</span><p>It counts how many strangers understood each version.</p></div>
+<p class="porque"><span>Why</span> A new version can feel better just because it's new. In this test, more strangers need to understand it.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 4 pieces</p>
+<h2>Four real tests with material from INEMA</h2>
+<p class="sub">We tested our own material and included the examples that failed.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="1100"><div class="ctl"><span>The top of one of our pages</span><button data-btn="" type="button">Pause</button></div>
+<div class="pg"><figure data-at="1"><img alt="Old page header titled Hands Off the Wheel" src="../assets/ex-pagina-antes.jpg" width="640" height="360" loading="lazy"/></figure><p class="vd nao" data-at="2"><b>0 out of 2</b> "Sounds like it's about cars."</p><figure data-at="3"><img alt="New page header titled Let AI work on its own while protecting what you can't undo" src="../assets/ex-pagina-depois.jpg" width="640" height="360" loading="lazy"/></figure><p class="vd sim" data-at="4"><b>2 out of 2</b> "A kit that helps AI work more safely on its own."</p></div></div>
+<div class="jl-txt">
+<p class="num">Piece 1</p>
+<h3>Page</h3>
+<p class="bom">Shows whether the top of the page tells people what you offer.</p>
+<p>The old title was "Hands Off the Wheel." It was a way of saying you could let AI work without watching over it. One first-time viewer said the title sounded like it was about cars. Both missed the point about safety. The new title spells it out.</p>
+<p class="analogia">Like in everyday life: a bakery with a sign that says "Sweet Dreams." The neighbors know the place. People walking by think it sells mattresses.</p>
+<ul class="chips"><li>screenshot from a computer or phone</li><li>only what you see without scrolling</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="3" data-ms="1100"><div class="ctl"><span>A banner of ours that failed the test</span><button data-btn="" type="button">Pause</button></div>
+<div class="im"><img alt="Carrossel Z banner with three panels that look like calendars" src="../assets/ex-carrossel.jpg" width="560" height="315" loading="lazy"/><dl><div data-at="1"><dt>What's it about?</dt><dd>"Images that look like calendars."</dd></div><div data-at="2"><dt>What do I get out of it?</dt><dd>"I can't tell."</dd></div><div class="x" data-at="3"><dt>Result</dt><dd>0 out of 2 understood</dd></div></dl></div></div>
+<div class="jl-txt">
+<p class="num">Piece 2</p>
+<h3>Image</h3>
+<p class="bom">Works for covers, ads, posters, and flyers.</p>
+<p>The project helps you turn an idea into a carousel, a series of images you swipe through on social media. The banner shows the name and three attractive panels, but it leaves out what the project does. Both first-time viewers only saw calendars.</p>
+<p class="analogia">Like in everyday life: everyone loves the poster, but nobody knows when the party is.</p>
+<ul class="chips"><li>photo or graphic</li><li>scaled down to phone size</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="1000"><div class="ctl"><span>The first 3 seconds</span><button data-btn="" type="button">Pause</button></div>
+<div class="vi"><div class="fita"><img alt="Four frames from the start of a short video" src="../assets/ex-video.jpg" width="818" height="356" loading="lazy"/><i data-at="1"></i><i data-at="2"></i><i data-at="3"></i></div><p class="tp"><span>0 s</span><span>1 s</span><span>2 s</span><span>3 s</span></p><p class="vd sim" data-at="3"><b>8 out of 8</b> reviews got the topic right</p><p class="vd nao" data-at="4"><b>Still</b> the blank phone screens caused confusion</p></div></div>
+<div class="jl-txt">
+<p class="num">Piece 3</p>
+<h3>Video</h3>
+<p class="bom">Checks just the opening with the sound off.</p>
+<p>In the first version of the test, we used two AI tools to review four versions of one of our videos. Every review got the topic right. The AI tools still flagged blank phone screens and a "0" with no explanation. Even when a video passes, there can be things to fix.</p>
+<p class="analogia">Like in everyday life: when you flip through TV channels, you decide whether to keep watching before the scene ends.</p>
+<ul class="chips"><li>four frames, in order</li><li>sound off</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="1100"><div class="ctl"><span>Two ways to say the same thing</span><button data-btn="" type="button">Pause</button></div>
+<div class="tx"><p class="fr" data-at="1">AI with proof</p><p class="vd nao" data-at="2"><b>0 out of 2</b> "Proof that it works, or a math proof?"</p><p class="fr" data-at="3">Your agent only says it's done after proving it</p><p class="vd sim" data-at="4"><b>2 out of 2</b> understood</p></div></div>
+<div class="jl-txt">
+<p class="num">Piece 4</p>
+<h3>Text</h3>
+<p class="bom">For headlines, captions, email subject lines, and messages.</p>
+<p>The program takes up to 12 words from the first sentence. That's about what you can read in 3 seconds. "AI with proof" is short and punchy if you already know what it means. A first-time viewer might take "proof" to mean a math proof.</p>
+<p class="analogia">Like in everyday life: when a message pops up on your lock screen, the first few words tell you whether to open it.</p>
+<ul class="chips"><li>up to 12 words</li><li>no file needed</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Page</th><th>Image</th><th>Video</th><th>Text</th></tr></thead>
+<tbody>
+<tr><th>What you provide</th><td>a screenshot of the top of the page</td><td>the photo or graphic</td><td>the video file</td><td>the sentence</td></tr>
+<tr><th>What a first-time viewer sees</th><td>what you see without scrolling</td><td>the scaled-down image</td><td>4 frames from the first 3 seconds</td><td>up to 12 words</td></tr>
+<tr><th>What usually helps</th><td>rewrite the headline</td><td>add the missing line to the graphic</td><td>fix the opening screen</td><td>say who does what</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Important questions</p>
+<h2>Three questions before you trust the result</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>Is the AI really a stranger?</h3>
+<img alt="A visitor's shoes on a doormat in front of a partly open door" class="quem-img" height="507" loading="lazy" src="../assets/q-estranho.jpg" width="760"/>
+<p class="sub">It simulates a stranger's reaction. It helps you catch big mistakes early without bothering anyone.</p>
+<div class="duas">
+<div class="bloco"><h3>What it gets right</h3><p>It doesn't know you or try to please you. It tells you what confused it. The kit also turns off your personal instructions so the AI doesn't know who made the piece.</p></div>
+<div class="bloco"><h3>How it's different</h3><p>It's more patient than most people. It reads fine print a person might skip. That's why a fail tells you more than a pass. When the piece matters, show it to someone who wasn't involved, too.</p></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> rehearsing in front of a mirror helps you catch a lot, but a live audience is another story.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>If it passed, will it sell?</h3>
+<img alt="A red dress lit up in a store window" class="quem-img" height="507" loading="lazy" src="../assets/q-vender.jpg" width="760"/>
+<p class="sub">The test answers just one question. Did the person understand what it was about?</p>
+<div class="duas">
+<div class="bloco"><h3>What you learn</h3><p>What came across, what they missed, and what confused them.</p></div>
+<div class="bloco"><h3>What's still up in the air</h3><p>Whether they want it, whether they can afford it, and whether the video will reach a lot of people.</p></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> a good window display shows what the store sells. Passersby decide whether to go in.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>It failed. What should I change?</h3>
+<img alt="A hand replaces a confusing poster with a simple one" class="quem-img" height="507" loading="lazy" src="../assets/q-conserto.jpg" width="760"/>
+<p class="sub">Start with what the stranger said was missing. Change one thing at a time so you know what fixed it.</p>
+<div class="duas">
+<div class="bloco"><h3>The most common fix</h3><p>Replace the metaphor with a plain description of who does what and for whom. That's what changed the result for our pieces.</p></div>
+<div class="bloco"><h3>When the fix doesn't work</h3><p>We rewrote one of our pages, and it still failed. The new text mentioned so many systems that no one realized what the page was for. It's where you make videos.</p></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> if a recipe goes wrong, don't change the oven, the flour, and the egg all on the same day.</p>
+</div>
+</div></section>
+
+<section id="custos"><div class="wrap">
+<p class="kicker">What uses AI</p>
+<h2>Where the kit uses AI, a program, or an API</h2>
+<p class="sub">The kit uses the Codex or Claude Code subscription you already pay for, with no per-call charges. Usage counts toward your plan’s limit.</p>
+<div class="tres-c">
+<div class="bloco"><h3>🧠 AI through your subscription</h3><p class="mut">The AI takes a fresh look. A separate chat compares what it saw with what you meant. That’s 2 questions per piece with one AI, or 4 with both.</p></div>
+<div class="bloco"><h3>⚙️ Program on your computer</h3><p class="mut">The program trims the video, clips the top of the page and the sentence, and tallies the before-and-after results. It uses none of your subscription allowance.</p></div>
+<div class="bloco"><h3>🔌 Service API</h3><p class="mut">None.</p></div>
+</div>
+<table class="tabela">
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td>Prepare the piece</td><td>⚙️ The program</td><td>Nothing</td><td>No model needed</td></tr>
+<tr><td>Take a fresh look</td><td>🧠 Codex or Claude, or both if you have them</td><td>Subscription allowance</td><td><code>TESTE3S_CODEX_MODELO</code> and <code>TESTE3S_CLAUDE_MODELO</code></td></tr>
+<tr><td>Compare with what you meant</td><td>🧠 The other AI. If you only have one, use a separate chat with it.</td><td>Subscription allowance</td><td><code>TESTE3S_CODEX_MODELO</code> and <code>TESTE3S_CLAUDE_MODELO</code></td></tr>
+<tr><td>Compare before and after</td><td>⚙️ The program</td><td>Nothing beyond the two tests</td><td>No model needed</td></tr>
+</table>
+<p class="sub">The kit reads both optional variables from kit/comum.py. If you leave them unset, Codex and Claude Code use their default models.</p>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you install</p>
+<h2>What you need and what the kit doesn’t promise</h2>
+<div class="duas">
+<div class="bloco">
+<h3>What you need</h3>
+<ul class="lista sim">
+<li><div><strong>Codex or Claude Code.</strong><span>These AI tools work on your computer. <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> uses your ChatGPT account. <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> uses your Claude account. You only need one subscription.</span></div></li>
+<li><div><strong>A computer with two free programs.</strong><span>Python runs the kit, and FFmpeg opens images and videos. Your AI checks what’s missing and installs it with your permission. Tested on Linux on December 23, 2026.</span></div></li>
+<li><div><strong>Your content and one sentence.</strong><span>Provide the file or a screenshot, plus one sentence saying what you want people to understand.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What the kit doesn’t promise</h3>
+<ul class="lista">
+<li><div><strong>Sales or a viral video.</strong><span>It only tells you whether your content is easy to understand.</span></div></li>
+<li><div><strong>A substitute for human feedback.</strong><span>It’s a first check before you show your content to someone.</span></div></li>
+<li><div><strong>A rewrite or redesign.</strong><span>It points out what didn’t come through. Your AI can suggest a fix, and you decide what to change.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">In practice</p>
+<h2>To get started, paste this prompt into your AI</h2>
+<ol class="tres">
+<li><p>On your computer, download the <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> or <a href="https://claude.com/download" target="_blank" rel="noopener">Claude</a> app (choose the “Code” tab). Create an empty folder, like “my-tests,” and open it in the app.</p></li>
+<li><p>Paste the prompt into the chat and send it. The AI will explain what it plans to do and wait for your approval.</p></li>
+<li><p>Share your content and say in one sentence what the viewer should understand.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>This prompt is for the AI. You can just copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">Read the https://github.com/inematds/teste-3-segundos repository, including the README and the skill at skill/teste-3-segundos/SKILL.md. Explain in plain language what the kit does and what it doesn't promise. Don't install or change anything until I say yes. Once I say yes, download the kit to a folder on my computer and run the command that checks whether everything is ready (python3 -m kit pronto). If Python, FFmpeg, or my AI's command-line tool (codex or claude) is missing, explain what I need in one sentence. Ask before installing it and tell me how to sign in to my account. When the kit says it's ready, ask me for my content (a video, an image, a screenshot of the top of a page, or a sentence). Ask me to say in one sentence what the viewer should understand. Run the test and tell me in plain language what a first-time viewer understood, what confused them, and what they missed. If the content doesn't pass, suggest one fix at a time. Wait for my revision, then compare it with the original. Don't change my sentence about what I meant just to make the content pass. Don't publish anything.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Want to try it without installing anything?</h3><p class="mut">Show your content to someone who's never seen it for 3 seconds. Hide it and ask what it's about, who it's for, and what they'd get out of it. Don't explain anything beforehand. It's the same test with a real person.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The AI downloads the kit when you use the prompt above. There's no installer. The repository is at <a href="https://github.com/inematds/teste-3-segundos" target="_blank" rel="noopener">github.com/inematds/teste-3-segundos</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You'll find the commands and files in the <a href="https://github.com/inematds/teste-3-segundos/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/teste-3-segundos/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>See the project in action</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>What we tested and what the numbers showed</h2>
+<div class="numeros">
+<div class="numero"><b>14</b><span>INEMA pieces tested on December 23, 2026: 8 page headers, 4 banners, and 2 phrases. We finalized the list before testing.</span></div>
+<div class="numero"><b>6 of 14</b><span>failed, including a banner that’s currently live.</span></div>
+<div class="numero"><b>3 of 5</b><span>before-and-after pairs improved. In each case, the number of strangers who got the message went from 0 to 2. One pair already passed before the changes. Another still failed after the revision.</span></div>
+<div class="numero"><b>14 of 14</b><span>results stayed the same when we ran the test again. One of the 28 individual assessments changed.</span></div>
+<div class="numero"><b>40 s</b><span>to test all 14 pieces, five at a time, using both AIs.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">The comparison favors the revised versions. We used our current wording for what we wanted to say after fixing the project. On one page, the offer itself also changed. The sample is small, and every piece is ours. The pieces and full responses are in the kit’s examples folder.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions before you get started</h2>
+<div class="faq">
+<details><summary>Can I use just Codex or just Claude?</summary><p>Yes. With both, you get two fresh readers. One compares its reading with the other’s. With just one, it reads the material in one chat and makes the comparison in another.</p></details>
+<details><summary>Why can’t I just ask in my current AI chat?</summary><p>The AI already knows what the material is about. If it helped write it, it’ll know what you meant. A fresh reader needs to start from scratch.</p></details>
+<details><summary>What if the AI doesn’t respond?</summary><p>The result is marked “not tested.” No response never counts as a pass.</p></details>
+<details><summary>Can I test a client’s material?</summary><p>Yes, if you have permission. The material goes to the AI you already use and is subject to your account’s privacy rules.</p></details>
+<details><summary>My audience is technical. Will the test still help?</summary><p>Yes, with some judgment. A fresh reader may be unfamiliar with terms from your field. Say who the material is for in your one-sentence description. Keep that audience in mind when you review what confused the reader.</p></details>
+<details><summary>What other INEMA kits work well with this one?</summary><p>The test started as part of <a href="https://inematds.github.io/estilo-viral/guia/">Estilo Viral</a>, which puts together a whole video in a style you admire. Here, you can use the test on any material.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Which piece of your content would a stranger struggle to understand today?</h2>
+<p>The Teste dos 3 Segundos kit is free to use online at inema.club.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
+<p class="tresv"><a href="https://github.com/inematds/teste-3-segundos/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> · <a href="https://github.com/inematds/teste-3-segundos" target="_blank" rel="noopener">The kit on GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Teste dos 3 Segundos · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/teste-3-segundos" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='teste-3-segundos-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
