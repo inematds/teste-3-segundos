@@ -1,0 +1,6 @@
+longrun/
+logs/
+handoffs/
+__pycache__/
+*.pyc
+trabalho/
