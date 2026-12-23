@@ -40,7 +40,7 @@ kit/pronto.py      checks your machine and which AIs respond
 kit/__main__.py    the commands
 skill/teste-3-segundos/SKILL.md   step-by-step instructions for Codex or Claude Code
 exemplo/           14 INEMA pieces, with responses from both rounds
-tests/test_kit.py  19 tests that use none of your quota
+tests/test_kit.py  20 tests that use none of your quota
 trabalho/          your tests (outside Git)
 ```
 

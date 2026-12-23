@@ -37,7 +37,7 @@ kit/pronto.py      confere a máquina e quais IAs respondem
 kit/__main__.py    os comandos
 skill/teste-3-segundos/SKILL.md   o passo a passo para o Codex ou o Claude Code
 exemplo/           14 peças do INEMA, com as respostas das duas rodadas
-tests/test_kit.py  19 testes sem gastar cota
+tests/test_kit.py  20 testes sem gastar cota
 trabalho/          os seus testes (fora do git)
 ```
 

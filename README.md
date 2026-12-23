@@ -36,7 +36,7 @@ assinatura (o aplicativo sozinho não basta). O kit usa só a biblioteca padrão
 
 ```bash
 git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
-python3 -m unittest        # 19 testes com peças sintéticas; a IA é simulada e não gasta cota
+python3 -m unittest        # 20 testes com peças sintéticas; a IA é simulada e não gasta cota
 python3 -m kit pronto      # confere Python, FFmpeg e se a sua IA responde (1 pergunta curta a cada uma)
 ```
 

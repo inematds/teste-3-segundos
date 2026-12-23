@@ -115,6 +115,13 @@ class Testar(Base):
     def test_juiz_sem_sim_ou_nao_nao_aprova(self):
         self.assertEqual(self.com(ia("true"), "testar", "--texto", "Bolo", "--quis-dizer", QUIS)[0], 2)
 
+    def test_json_quebrado_ganha_uma_nova_tentativa(self):
+        boa = ia(True)
+        for quebradas, saida in ((1, 0), (2, 2)):
+            falhas = iter(["{quebrado"] * quebradas)
+            r, _ = self.com(lambda *a, **k: next(falhas, None) or boa(*a, **k), "testar", "--texto", "Bolo", "--quis-dizer", QUIS, prontos=["claude"])
+            self.assertEqual(r, saida)
+
     def test_imagem_vai_reduzida_e_guarda(self):
         vistos = []
         r, _ = self.com(ia(True, vistos=vistos), "testar", imagem(self.d / "capa.png", 1280, 720), "--quis-dizer", QUIS, "--guardar", self.d / "g")

@@ -33,7 +33,7 @@ The kit’s responses are in Portuguese. Translate them for me.
 
 ```bash
 git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
-python3 -m unittest        # 19 tests with synthetic samples. The AI is mocked, so the tests use no quota.
+python3 -m unittest        # 20 tests with synthetic samples. The AI is mocked, so the tests use no quota.
 python3 -m kit pronto      # Checks Python, FFmpeg, and whether your AI tools respond (1 short question each).
 ```
 

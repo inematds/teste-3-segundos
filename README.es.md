@@ -34,7 +34,7 @@ Muéstrame qué entendió la persona que no me conoce, qué la confundió y qué
 
 ```bash
 git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
-python3 -m unittest        # 19 pruebas con piezas sintéticas. La IA se simula y no consume cuota
+python3 -m unittest        # 20 pruebas con piezas sintéticas. La IA se simula y no consume cuota
 python3 -m kit pronto      # verifica Python, FFmpeg y si tu IA responde (1 pregunta corta para cada una)
 ```
 

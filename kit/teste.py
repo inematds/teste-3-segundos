@@ -23,13 +23,21 @@ Responda só com JSON: {{"entendeu": true ou false, "chegou": "o que a pessoa pe
 CAMPOS = ("do_que_e", "para_quem_e", "o_que_eu_ganho", "confunde")
 
 
+def _json(motor, pedido, imagens=()):
+    """Resposta malformada ganha UMA conversa nova; a pergunta é a mesma."""
+    try:
+        return extrai_json(perguntar(motor, pedido, imagens))
+    except ValueError:
+        return extrai_json(perguntar(motor, pedido, imagens))
+
+
 def _uma(leitor, juiz, pedido, imagens, quis_dizer):
     try:
-        bruto = extrai_json(perguntar(leitor, pedido, imagens))
+        bruto = _json(leitor, pedido, imagens)
         leitura = {c: str(bruto.get(c) or "").strip() for c in CAMPOS}
         if not leitura["do_que_e"]:
             raise ValueError("a leitura veio vazia")
-        v = extrai_json(perguntar(juiz, JUIZ.format(quis_dizer=quis_dizer, **{c: leitura[c] for c in CAMPOS[:3]})))
+        v = _json(juiz, JUIZ.format(quis_dizer=quis_dizer, **{c: leitura[c] for c in CAMPOS[:3]}))
         if not isinstance(v.get("entendeu"), bool):
             raise ValueError("quem compara não respondeu sim ou não")
     except (RuntimeError, ValueError) as e:

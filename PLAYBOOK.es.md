@@ -37,7 +37,7 @@ kit/pronto.py      verifica el equipo y qué IA responden
 kit/__main__.py    los comandos
 skill/teste-3-segundos/SKILL.md   el paso a paso para Codex o Claude Code
 exemplo/           14 piezas de INEMA, con las respuestas de las dos rondas
-tests/test_kit.py  19 pruebas que no consumen cuota
+tests/test_kit.py  20 pruebas que no consumen cuota
 trabalho/          tus pruebas (fuera de git)
 ```
 
