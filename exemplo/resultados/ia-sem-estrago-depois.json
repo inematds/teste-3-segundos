@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-ia-sem-estrago-depois.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Você deixa a IA (Claude Code) trabalhar sozinha sem que ela apague ou estrague o que não tem volta.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um kit grátis para a IA trabalhar sozinha com mais segurança.",
+      "para_quem_e": "Para quem usa o Claude Code.",
+      "o_que_eu_ganho": "Posso deixar a IA fazendo tarefas sem apagar pastas nem ler senhas.",
+      "confunde": "Não fica claro como o kit funciona.",
+      "entendeu": true,
+      "chegou": "Dá para deixar o Claude Code trabalhando sozinho com segurança, sem que ele apague pastas ou leia senhas.",
+      "faltou": "A ideia geral de proteger tudo o que não tem volta, que a pessoa reduziu a exemplos concretos como apagar pastas e ler senhas."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um kit grátis que põe proteções no Claude Code para a IA trabalhar sozinha sem apagar pastas, ler senhas ou estragar o que não tem volta.",
+      "para_quem_e": "Para quem usa o Claude Code, como diz a imagem à direita.",
+      "o_que_eu_ganho": "Posso pedir uma tarefa, ir fazer outra coisa e voltar com ela feita e testada, sem nada apagado e sem um \"pronto\" antes da hora.",
+      "confunde": "O título não diz que é um kit para o Claude Code, isso só aparece em letra pequena e na imagem, e quem não conhece o Claude Code não entende o que ele é.",
+      "entendeu": true,
+      "chegou": "A pessoa entendeu que pode deixar o Claude Code trabalhar sozinho sem apagar arquivos ou causar danos irreversíveis.",
+      "faltou": "Nada."
+    }
+  ]
+}

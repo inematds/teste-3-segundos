@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-inemaccbot-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Este kit instala num servidor um bot de Telegram que produz vídeos, com os sistemas de vídeo já prontos.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "É uma forma de rodar robôs de vídeo em um servidor usando o Codex.",
+      "para_quem_e": "Para quem usa robôs de vídeo e precisa deixar o computador ligado.",
+      "o_que_eu_ganho": "Posso desligar o computador e deixar os robôs trabalhando.",
+      "confunde": "Não fica claro se já funciona por completo ou se ainda falta resolver problemas.",
+      "entendeu": false,
+      "chegou": "É um jeito de deixar robôs de vídeo rodando num servidor com o Codex, para poder desligar o computador.",
+      "faltou": "Que é um kit que instala um bot de Telegram que produz vídeos, com os sistemas de vídeo já prontos, e não apenas um lugar para hospedar robôs que a pessoa já usa."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um jeito de colocar robôs que fazem vídeo num servidor alugado, ligado sempre, dentro de uma \"caixa\" (Docker) e usando a assinatura do Codex.",
+      "para_quem_e": "Para quem já tem robôs de vídeo rodando no próprio computador e usa, ou aceita usar, o Codex.",
+      "o_que_eu_ganho": "Poder desligar o computador e a fábrica de vídeos continuar no ar, começando por um pedido pronto para copiar.",
+      "confunde": "O título promete que tudo segue funcionando, mas o texto diz que o vídeo inteiro ainda não sai sozinho e que faltam 3 travas; também há muitos termos técnicos e não fica claro o que é o \"pedido\" do botão.",
+      "entendeu": false,
+      "chegou": "A pessoa entendeu que é possível manter robôs de vídeo funcionando em um servidor mesmo com o computador desligado.",
+      "faltou": "Não percebeu que o kit já fornece um bot de Telegram com os sistemas de vídeo prontos e presumiu que precisava ter robôs próprios."
+    }
+  ]
+}

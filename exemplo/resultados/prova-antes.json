@@ -1,0 +1,32 @@
+{
+  "peca": "prova-antes.txt",
+  "tipo": "texto",
+  "quis_dizer": "O seu agente de IA só vai dizer que terminou depois de provar que terminou.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "texto_visto": "IA com prova",
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Algo sobre inteligência artificial e prova.",
+      "para_quem_e": "não dá para saber",
+      "o_que_eu_ganho": "não dá para saber",
+      "confunde": "Não fica claro o que significa prova.",
+      "entendeu": false,
+      "chegou": "Que é algo sobre inteligência artificial e prova, sem saber para quem é nem o que ganha.",
+      "faltou": "Que o agente de IA da própria pessoa só vai dizer que terminou uma tarefa depois de provar que terminou."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "É algo sobre inteligência artificial que vem junto com algum tipo de prova.",
+      "para_quem_e": "não dá para saber",
+      "o_que_eu_ganho": "não dá para saber",
+      "confunde": "A palavra \"prova\" pode ser evidência de que funciona ou um exame, e o texto não diz qual das duas.",
+      "entendeu": false,
+      "chegou": "A pessoa associou inteligência artificial a algum tipo de prova.",
+      "faltou": "O agente de IA só vai declarar que terminou uma tarefa depois de comprovar que a concluiu."
+    }
+  ]
+}

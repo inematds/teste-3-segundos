@@ -1,0 +1,32 @@
+{
+  "peca": "prova-depois.txt",
+  "tipo": "texto",
+  "quis_dizer": "O seu agente de IA só vai dizer que terminou depois de provar que terminou.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "texto_visto": "Seu agente só vai dizer pronto depois de provar",
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um agente que precisa provar algo antes de dizer que está pronto.",
+      "para_quem_e": "não dá para saber",
+      "o_que_eu_ganho": "não dá para saber",
+      "confunde": "Que agente é esse e o que ele precisa provar?",
+      "entendeu": true,
+      "chegou": "É um agente que precisa provar algo antes de dizer que está pronto.",
+      "faltou": "Que o que ele prova é a própria conclusão da tarefa (a pessoa ficou só com \"algo\") e que se trata do agente de IA do próprio leitor."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Sobre fazer um \"agente\" só dizer que terminou uma tarefa depois de provar que ela está mesmo pronta.",
+      "para_quem_e": "Para quem já usa ou tem um agente, por causa do \"seu agente\", mas não dá para saber mais que isso.",
+      "o_que_eu_ganho": "Um agente que não diz \"pronto\" sem mostrar prova.",
+      "confunde": "Não fica claro que tipo de agente é (programa de IA ou pessoa), que prova é essa, nem se o texto é um produto, uma aula ou uma dica.",
+      "entendeu": true,
+      "chegou": "O agente só declara a tarefa concluída depois de provar que ela está pronta.",
+      "faltou": "Nada."
+    }
+  ]
+}

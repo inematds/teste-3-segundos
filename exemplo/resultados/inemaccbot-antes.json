@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-inemaccbot-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Este kit instala num servidor um bot de Telegram que produz vídeos, com os sistemas de vídeo já prontos.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Uma forma de manter robôs de vídeo funcionando em um servidor usando o Codex.",
+      "para_quem_e": "Para quem usa robôs de vídeo no computador.",
+      "o_que_eu_ganho": "Posso desligar meu computador e deixar os robôs trabalhando 24 horas por dia.",
+      "confunde": "Não fica claro se é um curso, um programa ou um serviço pronto.",
+      "entendeu": false,
+      "chegou": "Dá para manter robôs de vídeo rodando 24 horas por dia num servidor, sem depender do próprio computador ligado.",
+      "faltou": "Que é um kit que instala um bot de Telegram que produz vídeos, com os sistemas de vídeo já prontos, e não só um lugar para hospedar robôs que a pessoa já tem."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um jeito de colocar robôs que fazem vídeo num servidor alugado, ligado sempre, dentro de uma caixa fechada (Docker) e usando a assinatura do Codex.",
+      "para_quem_e": "Para quem já tem robôs de vídeo rodando no próprio computador e usa, ou aceita usar, o Codex.",
+      "o_que_eu_ganho": "Posso desligar o meu computador e os robôs de vídeo continuam trabalhando no servidor, embora a página avise que o vídeo inteiro ainda não sai sozinho.",
+      "confunde": "O título diz que a fábrica segue no ar, mas o texto diz que o vídeo inteiro ainda não sai sozinho e que faltam 3 travas; também não fica claro o que é o \"pedido\" do botão \"Copiar o pedido e começar\".",
+      "entendeu": false,
+      "chegou": "A pessoa entendeu que os robôs de vídeo podem funcionar num servidor mesmo com o computador desligado.",
+      "faltou": "Não percebeu que o kit já inclui os sistemas de vídeo prontos e instala um bot de Telegram que produz vídeos, presumindo que precisa ter seus próprios robôs."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-ia-sem-estrago-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Você deixa a IA (Claude Code) trabalhar sozinha sem que ela apague ou estrague o que não tem volta.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um método para deixar o Claude Code terminar tarefas sozinho.",
+      "para_quem_e": "Para quem usa o Claude Code e fica vigiando cada passo.",
+      "o_que_eu_ganho": "Posso parar de acompanhar a tarefa o tempo todo e de clicar em permitir.",
+      "confunde": "Não fica claro quais são as três trocas nem o que vem no kit grátis.",
+      "entendeu": false,
+      "chegou": "É um método para o Claude Code terminar tarefas sozinho, sem a pessoa precisar vigiar cada passo nem clicar em permitir.",
+      "faltou": "A proteção: a IA trabalha sozinha sem apagar ou estragar o que não tem volta."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um método com kit grátis, chamado \"Fora do volante\", para o Claude Code terminar tarefas sem a pessoa ficar vigiando.",
+      "para_quem_e": "Para quem já usa o Claude Code e fica acompanhando cada passo e clicando em permitir.",
+      "o_que_eu_ganho": "Parar de vigiar o Claude, de clicar em permitir e de descobrir o erro só no fim, fazendo três trocas.",
+      "confunde": "O nome e a foto do volante lembram carro, a página não explica o que é Claude Code, e o topo não diz quais são as três trocas.",
+      "entendeu": false,
+      "chegou": "É possível deixar o Claude Code trabalhar sozinho sem precisar vigiar cada passo ou aprovar cada ação.",
+      "faltou": "A ideia central de impedir que a IA apague ou estrague algo de forma irreversível."
+    }
+  ]
+}

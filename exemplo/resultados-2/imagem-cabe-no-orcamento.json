@@ -1,0 +1,31 @@
+{
+  "peca": "imagem-cabe-no-orcamento.jpg",
+  "tipo": "imagem",
+  "quis_dizer": "Um simulador grátis mostra se uma despesa cabe no seu orçamento e como pagar.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Planejamento de uma grande despesa para saber se cabe no orçamento.",
+      "para_quem_e": "Quem quer fazer uma compra grande e precisa se planejar.",
+      "o_que_eu_ganho": "Posso somar os custos e comparar se vale a pena juntar dinheiro, fazer por etapas ou parcelar.",
+      "confunde": "A furadeira dá a impressão de que é só para quem vai fazer uma reforma.",
+      "entendeu": true,
+      "chegou": "Dá para planejar uma despesa grande, saber se ela cabe no orçamento e comparar formas de pagar: juntar dinheiro, fazer por etapas ou parcelar.",
+      "faltou": "Não percebeu que se trata de um simulador nem que é grátis."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "É sobre planejar uma despesa grande, como uma reforma, para saber se ela cabe no orçamento.",
+      "para_quem_e": "Para quem quer fazer um gasto grande, ao que parece uma obra em casa, e não sabe se o dinheiro dá.",
+      "o_que_eu_ganho": "Consigo somar os custos, ver quando a despesa cabe e comparar 3 caminhos: juntar, fazer em etapas ou parcelar.",
+      "confunde": "A furadeira grande faz parecer anúncio de ferramenta ou de reforma, e não fica claro se é um site, uma planilha ou um curso, nem se é grátis.",
+      "entendeu": true,
+      "chegou": "Entendeu que pode verificar se uma despesa cabe no orçamento e comparar formas de pagá-la.",
+      "faltou": "Não identificou explicitamente que se trata de um simulador gratuito."
+    }
+  ]
+}

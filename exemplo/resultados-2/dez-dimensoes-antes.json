@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-dez-dimensoes-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Esta página mostra o que é certo e o que é errado no vídeo das 10 dimensões que viralizou.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um kit gratuito que usa as dez dimensões como metáfora para tomar decisões.",
+      "para_quem_e": "Para quem precisa decidir sobre emprego, compras ou estudos.",
+      "o_que_eu_ganho": "Onze perguntas para descobrir qual é o próximo passo.",
+      "confunde": "A relação entre as dez dimensões da física e as onze perguntas não fica clara de imediato.",
+      "entendeu": false,
+      "chegou": "Que é um kit gratuito com onze perguntas que usa as dez dimensões como metáfora para ajudar a decidir sobre emprego, compras ou estudos.",
+      "faltou": "Que a página analisa o vídeo viral das 10 dimensões e mostra o que nele é certo e o que é errado."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um kit grátis que usa a ideia das 10 dimensões, de um vídeo que viralizou, como uma escada de 11 perguntas para pensar uma decisão, separando o que é física do que é metáfora.",
+      "para_quem_e": "Para quem precisa decidir algo, como um emprego, uma compra ou a volta aos estudos, e de preferência já usa uma IA como Claude Code ou Codex.",
+      "o_que_eu_ganho": "Um roteiro grátis de 11 perguntas que vai do fato ao próximo passo de hoje, e a explicação do que é física medida e do que a ciência não confirma.",
+      "confunde": "Fala em 10 dimensões mas em 11 perguntas, mistura física com decisão pessoal, e o botão \"Copiar o pedido e começar\" não diz que pedido é esse nem onde colar.",
+      "entendeu": false,
+      "chegou": "A pessoa percebeu que a página aborda o vídeo viral das 10 dimensões e distingue física de metáfora.",
+      "faltou": "Ela não percebeu que o objetivo principal é mostrar o que está certo e errado no vídeo, e interpretou a página como um kit para tomar decisões."
+    }
+  ]
+}

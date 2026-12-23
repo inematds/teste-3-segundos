@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-dez-dimensoes-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Esta página mostra o que é certo e o que é errado no vídeo das 10 dimensões que viralizou.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um kit gratuito que usa as 10 dimensões como metáfora para ajudar a tomar decisões.",
+      "para_quem_e": "Para quem precisa decidir sobre emprego, compras ou estudos.",
+      "o_que_eu_ganho": "11 perguntas para entender minha situação e escolher o próximo passo.",
+      "confunde": "Não fica claro de imediato o que as dimensões da física têm a ver com minhas decisões.",
+      "entendeu": false,
+      "chegou": "É um kit gratuito com 11 perguntas que usa as 10 dimensões como metáfora para ajudar a tomar decisões pessoais.",
+      "faltou": "Que a página analisa o vídeo viral das 10 dimensões e mostra o que nele é certo e o que é errado."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um kit grátis que usa a ideia do vídeo das 10 dimensões como metáfora: uma escada de 11 perguntas para pensar uma decisão, separando o que é física do que é metáfora.",
+      "para_quem_e": "Para quem precisa decidir algo, como um emprego, uma compra ou a volta aos estudos, e parece ser mais fácil para quem já usa uma IA como Claude Code ou Codex.",
+      "o_que_eu_ganho": "Um caminho de 11 perguntas, do fato ao próximo passo, para achar o que fazer hoje, de graça, e a explicação do que é ciência e do que não é no vídeo.",
+      "confunde": "Mistura física e tomada de decisão, fala em 10 dimensões mas 11 perguntas, e não fica claro o que é o \"pedido\" que se copia no botão nem se o kit é um programa, um texto ou um site.",
+      "entendeu": false,
+      "chegou": "A pessoa percebeu que a página diferencia ciência de metáfora no vídeo das 10 dimensões.",
+      "faltou": "Entender que o objetivo principal é mostrar os acertos e erros do vídeo viral, e não oferecer um kit para tomar decisões."
+    }
+  ]
+}

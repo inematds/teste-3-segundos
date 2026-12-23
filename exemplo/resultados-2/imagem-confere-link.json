@@ -1,0 +1,31 @@
+{
+  "peca": "imagem-confere-link.jpg",
+  "tipo": "imagem",
+  "quis_dizer": "Você descobre se um link recebido por mensagem é falso, com letras trocadas.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Uma ferramenta para identificar letras falsas em links.",
+      "para_quem_e": "Para quem quer evitar golpes ao clicar em links.",
+      "o_que_eu_ganho": "Posso descobrir se um link imita o endereço do meu banco antes de clicar.",
+      "confunde": "Não fica claro como usar a ferramenta.",
+      "entendeu": true,
+      "chegou": "É uma ferramenta que mostra se um link é falso, imitando um endereço verdadeiro com letras trocadas, antes de a pessoa clicar.",
+      "faltou": "Só o detalhe de que o link chega por mensagem."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "É o anúncio do Confere Link, que parece ser uma ferramenta para ver se o endereço de um link tem uma letra falsa, de outro alfabeto, imitando a verdadeira.",
+      "para_quem_e": "Não está escrito, mas parece ser para quem recebe links e tem medo de cair em um site falso, por exemplo do banco.",
+      "o_que_eu_ganho": "Posso descobrir a letra falsa antes de clicar e evitar entrar em um site que imita o do meu banco.",
+      "confunde": "Termos como \"ataque homográfico\", \"forma XN--\" e \"mistura de alfabetos\" são difíceis, \"sem internet\" não é explicado, e não fica claro se é um site, um aplicativo ou uma aula.",
+      "entendeu": true,
+      "chegou": "É possível identificar um link falso pelas letras trocadas no endereço antes de clicar.",
+      "faltou": "Não mencionou explicitamente que o link foi recebido por mensagem."
+    }
+  ]
+}

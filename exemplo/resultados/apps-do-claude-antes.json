@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-apps-do-claude-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "O Claude agora cria aplicativos no seu computador, e este kit ajuda a escolher quais valem a pena.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Como usar o Claude para criar aplicativos úteis no computador.",
+      "para_quem_e": "Para quem usa o Claude e quer economizar tempo nas tarefas da semana.",
+      "o_que_eu_ganho": "Aprendo a escolher quais aplicativos vale a pena criar para facilitar minha rotina.",
+      "confunde": "Não fica claro se o filtro é uma ferramenta ou um jeito de escolher os aplicativos.",
+      "entendeu": true,
+      "chegou": "Dá para usar o Claude para criar aplicativos no computador, e o material ajuda a escolher quais valem a pena criar.",
+      "faltou": "Que isso é uma novidade (o Claude agora faz isso) e que o material é um kit, não uma aula de como criar."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "É uma página sobre transformar as páginas que o Claude faz em aplicativos no computador, usando um \"filtro\" para escolher quais valem a pena criar.",
+      "para_quem_e": "Parece ser para quem já usa o Claude e quer criar aplicativos para o seu dia a dia, mas a página não diz isso claramente.",
+      "o_que_eu_ganho": "Um pedido pronto para copiar, com o qual o Claude olha a minha semana e me ajuda a criar só os aplicativos que valem, começando pelo que mais come o meu tempo.",
+      "confunde": "Não fica claro o que é exatamente o \"filtro do app\", nem o que é o Claude para quem não conhece, e \"precisa de trinta\" só faz sentido depois de ler o texto menor.",
+      "entendeu": true,
+      "chegou": "O Claude cria aplicativos no computador e o kit ajuda a escolher quais valem a pena criar.",
+      "faltou": "A novidade de que o Claude agora tem essa capacidade ficou menos clara."
+    }
+  ]
+}

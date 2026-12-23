@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-ia-sem-estrago-depois.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Você deixa a IA (Claude Code) trabalhar sozinha sem que ela apague ou estrague o que não tem volta.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um kit grátis para a IA trabalhar sozinha sem causar danos irreversíveis.",
+      "para_quem_e": "Para quem usa o Claude Code.",
+      "o_que_eu_ganho": "Posso deixar a IA fazer e testar tarefas sem apagar pastas ou ler senhas.",
+      "confunde": "Não fica claro como o kit funciona.",
+      "entendeu": true,
+      "chegou": "É um kit grátis para quem usa o Claude Code deixar a IA trabalhar sozinha sem causar danos irreversíveis, como apagar pastas ou ler senhas.",
+      "faltou": "nada"
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um kit grátis que põe proteções no Claude Code para a IA trabalhar sozinha sem estragar o que não tem volta, como apagar pastas.",
+      "para_quem_e": "Para quem usa o Claude Code, como diz a imagem da página.",
+      "o_que_eu_ganho": "Posso pedir uma tarefa, ir fazer outra coisa e voltar com ela feita e testada, sem pasta apagada nem senha lida.",
+      "confunde": "O título não diz que é para o Claude Code, isso só aparece em letra menor, e não fica claro o que vem no kit nem o que é \"INEMA.CLUB PRO\" ao lado de \"grátis\".",
+      "entendeu": true,
+      "chegou": "A pessoa entendeu que pode deixar o Claude Code trabalhar sozinho com proteções contra danos irreversíveis.",
+      "faltou": "Nada."
+    }
+  ]
+}

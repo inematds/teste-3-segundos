@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-inemaccbot-depois.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Este kit instala num servidor um bot de Telegram que produz vídeos, com os sistemas de vídeo já prontos.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um kit para instalar um bot do Telegram e sete sistemas de vídeo em um servidor.",
+      "para_quem_e": "Para quem quer usar um bot e sistemas de vídeo em um servidor.",
+      "o_que_eu_ganho": "Tudo pronto para instalar junto e ficar funcionando o tempo todo.",
+      "confunde": "Não fica claro o que os sete sistemas fazem nem o que são Docker, VPS e Codex.",
+      "entendeu": false,
+      "chegou": "É um kit que instala num servidor um bot de Telegram e sete sistemas de vídeo, tudo pronto e funcionando o tempo todo.",
+      "faltou": "Que é o bot que produz os vídeos usando esses sistemas: a pessoa viu bot e sistemas como coisas separadas e não disse que o resultado são vídeos prontos."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um kit que instala, com Docker, um bot de pedidos no Telegram junto com 7 sistemas de vídeo em um computador alugado que fica sempre ligado (VPS).",
+      "para_quem_e": "Não está dito; parece ser para quem já usa ou quer usar VPS, Docker e Codex para trabalhar com vídeos.",
+      "o_que_eu_ganho": "Um bot e 7 sistemas de vídeo já prontos em um só pacote, funcionando mesmo com o meu PC desligado.",
+      "confunde": "O aviso no topo diz que a página mudou de endereço, o título fala em 7 sistemas e a imagem em 6, e há muitos nomes sem explicação, como Codex, rtex e r7ex.",
+      "entendeu": false,
+      "chegou": "O kit instala em um servidor um bot de Telegram junto com sete sistemas de vídeo prontos.",
+      "faltou": "A pessoa não percebeu que o próprio bot produz vídeos, entendendo-o apenas como um bot de pedidos."
+    }
+  ]
+}

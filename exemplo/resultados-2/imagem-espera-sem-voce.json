@@ -1,0 +1,31 @@
+{
+  "peca": "imagem-espera-sem-voce.jpg",
+  "tipo": "imagem",
+  "quis_dizer": "Você pede um trabalho longo à IA, sai de perto e recebe um aviso quando termina.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um jeito de deixar um trabalho longo seguir sozinho e receber um aviso quando terminar.",
+      "para_quem_e": "Para quem precisa esperar tarefas demoradas terminarem.",
+      "o_que_eu_ganho": "Posso fazer outras coisas enquanto o trabalho continua.",
+      "confunde": "Não fica claro o que é o vigia nem como funcionam as três formas de espera.",
+      "entendeu": true,
+      "chegou": "Dá para deixar um trabalho longo rodando sozinho, fazer outras coisas enquanto isso e receber um aviso quando terminar.",
+      "faltou": "Que o trabalho é pedido a uma IA, que é quem o executa."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "É sobre um jeito de deixar um trabalho longo rodando sozinho, com um \"vigia\" que confere e avisa no celular quando termina.",
+      "para_quem_e": "Não dá para saber ao certo; parece ser para quem deixa tarefas demoradas rodando no computador.",
+      "o_que_eu_ganho": "Não preciso ficar esperando: disparo o trabalho, saio e recebo um aviso no fim.",
+      "confunde": "Não diz que tipo de trabalho é nem se é curso, programa ou guia; \"fluxo com portão\", \"fila que retoma\" e \"sessão nova\" não são explicados, e o robô com caixas faz pensar em fábrica ou entregas.",
+      "entendeu": true,
+      "chegou": "A pessoa entendeu que pode iniciar um trabalho longo, sair e receber um aviso quando terminar.",
+      "faltou": "Não ficou claro que o trabalho é solicitado à IA."
+    }
+  ]
+}

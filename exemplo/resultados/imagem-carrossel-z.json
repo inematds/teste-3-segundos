@@ -1,0 +1,31 @@
+{
+  "peca": "imagem-carrossel-z.jpg",
+  "tipo": "imagem",
+  "quis_dizer": "Você usa a IA para transformar uma ideia em um carrossel de imagens que responde à pergunta da capa.",
+  "resultado": "NÃO PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Algo chamado Carrossel Z, com imagens que parecem calendários.",
+      "para_quem_e": "não dá para saber",
+      "o_que_eu_ganho": "não dá para saber",
+      "confunde": "Não fica claro o que é o Carrossel Z nem o que ele tem a ver com os calendários.",
+      "entendeu": false,
+      "chegou": "Que existe algo chamado Carrossel Z, com imagens que parecem calendários.",
+      "faltou": "Que você usa a IA para transformar uma ideia em um carrossel de imagens que responde à pergunta da capa."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Algo chamado \"Carrossel Z\", com três placas de vidro penduradas que parecem calendários, uma delas com um dia marcado em amarelo; o que é exatamente, não dá para saber.",
+      "para_quem_e": "não dá para saber",
+      "o_que_eu_ganho": "não dá para saber",
+      "confunde": "Só aparece o nome, sem explicar o que é, e não fica clara a ligação entre \"carrossel\", o \"Z\" e os calendários.",
+      "entendeu": false,
+      "chegou": "A pessoa identificou o nome Carrossel Z e três placas de vidro que parecem calendários.",
+      "faltou": "Entender que a IA transforma uma ideia em um carrossel de imagens que responde à pergunta da capa."
+    }
+  ]
+}

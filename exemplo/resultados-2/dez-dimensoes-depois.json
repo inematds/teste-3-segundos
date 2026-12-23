@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-dez-dimensoes-depois.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "Esta página mostra o que é certo e o que é errado no vídeo das 10 dimensões que viralizou.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Uma análise do que está certo e errado em um vídeo sobre dez dimensões.",
+      "para_quem_e": "Para quem quer entender se o que o vídeo diz tem base científica.",
+      "o_que_eu_ganho": "Entender quais dimensões têm base científica e quais são invenção do vídeo.",
+      "confunde": "O título fala em dez dimensões, mas o texto fala em onze e diz que só cinco têm base.",
+      "entendeu": true,
+      "chegou": "A página analisa o que está certo e o que está errado no vídeo das dez dimensões, separando o que tem base científica do que é invenção.",
+      "faltou": "Que o vídeo viralizou, um detalhe que não muda a mensagem principal."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Uma página que confere um vídeo viral sobre as 10 dimensões, mostrando uma por uma o que está certo ou errado.",
+      "para_quem_e": "Não diz diretamente, mas parece ser para quem viu o vídeo das 10 dimensões ou tem curiosidade sobre o assunto.",
+      "o_que_eu_ganho": "Em uns 10 minutos de leitura, grátis e sem instalar nada, fico sabendo o que no vídeo tem base e o que é invenção, com fonte.",
+      "confunde": "Os números se misturam (10 dimensões, conta 11, só 5 têm base), e não fica claro que vídeo é esse nem para que serve o botão \"Copiar o pedido para a sua IA\".",
+      "entendeu": true,
+      "chegou": "A página verifica o vídeo viral das 10 dimensões e mostra o que está certo e o que está errado.",
+      "faltou": "nada"
+    }
+  ]
+}

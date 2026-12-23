@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-apps-do-claude-antes.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "O Claude agora cria aplicativos no seu computador, e este kit ajuda a escolher quais valem a pena.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Como transformar páginas criadas pelo Claude em aplicativos para o computador.",
+      "para_quem_e": "Para quem usa o Claude e quer criar aplicativos úteis no dia a dia.",
+      "o_que_eu_ganho": "Ajuda para escolher quais aplicativos criar para economizar tempo.",
+      "confunde": "Não fica claro o que é o filtro do app nem como ele funciona.",
+      "entendeu": true,
+      "chegou": "O Claude cria aplicativos para o computador e o material ajuda a escolher quais criar para economizar tempo.",
+      "faltou": "Que isso é uma novidade do Claude, que agora cria o aplicativo ele mesmo, e não só um jeito de transformar páginas já prontas em aplicativos."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Uma página sobre criar aplicativos com o Claude e usar um \"filtro\" para escolher só os que valem a pena.",
+      "para_quem_e": "Para quem já usa o Claude no computador e quer transformar tarefas da semana em aplicativos.",
+      "o_que_eu_ganho": "Um pedido pronto para copiar, que faz o Claude olhar a minha semana e construir só os aplicativos que valem, começando pelo que mais toma meu tempo.",
+      "confunde": "Não fica claro o que é exatamente o \"filtro do app\" (um texto para copiar, um programa ou um curso), nem como o Claude \"olha a sua semana\".",
+      "entendeu": true,
+      "chegou": "O Claude cria aplicativos no computador e o kit ajuda a escolher quais realmente valem a pena.",
+      "faltou": "A novidade de que o Claude agora tem essa capacidade."
+    }
+  ]
+}

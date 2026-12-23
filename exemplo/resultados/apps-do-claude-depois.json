@@ -1,0 +1,31 @@
+{
+  "peca": "pagina-apps-do-claude-depois.jpg",
+  "tipo": "pagina",
+  "quis_dizer": "O Claude agora cria aplicativos no seu computador, e este kit ajuda a escolher quais valem a pena.",
+  "resultado": "PASSOU",
+  "avisos": [],
+  "leituras": [
+    {
+      "leitor": "codex",
+      "juiz": "claude",
+      "do_que_e": "Um guia para escolher e criar aplicativos com o Claude.",
+      "para_quem_e": "Para quem quer criar aplicativos sem saber programar.",
+      "o_que_eu_ganho": "Um kit grátis para identificar quais aplicativos podem me poupar tempo e começar a criá-los.",
+      "confunde": "Não fica claro como funciona o filtro do app.",
+      "entendeu": true,
+      "chegou": "É um kit grátis que ajuda a identificar quais aplicativos valem a pena, por pouparem tempo, e a começar a criá-los com o Claude, mesmo sem saber programar.",
+      "faltou": "Que isso é uma novidade do Claude e que os aplicativos são criados no próprio computador da pessoa."
+    },
+    {
+      "leitor": "claude",
+      "juiz": "codex",
+      "do_que_e": "Um kit grátis com um pedido pronto para colar no Claude, que olha a sua semana e ajuda a escolher quais apps vale a pena criar.",
+      "para_quem_e": "Para quem usa o Claude Desktop no Mac ou no Windows e quer criar apps sem programar.",
+      "o_que_eu_ganho": "Crio só os apps que valem, começando pelo que mais come o meu tempo, sem juntar uma pilha de ícones que ninguém abre.",
+      "confunde": "Não fica claro o que é o \"filtro do app\" (parece um app, mas é um pedido para copiar) nem como o Claude \"olha a sua semana\", e a foto dos objetos de mesa não ajuda a explicar.",
+      "entendeu": true,
+      "chegou": "O Claude permite criar aplicativos no computador e o kit ajuda a escolher quais valem a pena criar.",
+      "faltou": "A novidade de que o Claude agora tem essa capacidade."
+    }
+  ]
+}
