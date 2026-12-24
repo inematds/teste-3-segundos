@@ -27,6 +27,26 @@ Mostre o que o estranho entendeu, o que confundiu e o que se perdeu. Não mude a
 - Que a peça vai vender ou viralizar. O teste só diz se dá para entender.
 - Que a IA substitui uma pessoa. Ela tem mais paciência que gente e lê letra pequena, mesmo com a imagem reduzida. "Não passou" pesa mais que "passou".
 
+## O que vem no kit
+
+Este kit serve para você descobrir, antes de publicar, se quem nunca ouviu falar de você entende a sua peça em 3 segundos. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Recorte de 3 segundos](kit/olhar.py)**: separa o que cabe em 3 segundos: 4 quadros do vídeo, a imagem reduzida, o topo da página ou a primeira frase.
+- **[Teste do estranho](kit/teste.py)**: mostra a peça a uma IA em conversa nova, que diz do que é, para quem é, o que se ganha e o que confunde.
+- **[Comparação com a sua frase](kit/teste.py)**: compara o que o estranho entendeu com o que você quis dizer e mostra o que chegou, o que faltou e se passou.
+- **[Antes e depois](kit/teste.py)**: testa duas versões da mesma peça e diz se a nova melhorou, piorou ou ficou igual.
+- **[Teste à mão](kit/__main__.py)**: grava o que o estranho vê e a pergunta pronta, para você colar numa conversa nova.
+- **[Conferência do computador](kit/pronto.py)**: confere se o Python e o FFmpeg estão instalados e se a sua IA responde, e avisa o que falta.
+
+**O que vem junto**
+
+- **[Instruções para a sua IA](skill/teste-3-segundos/SKILL.md)**: ensina o Codex ou o Claude Code a pedir a sua frase, rodar o teste, explicar o resultado e sugerir um conserto.
+- **[Playbook](PLAYBOOK.md)**: mostra como montar o kit do zero, com pedidos prontos para a IA e uma conferência em cada passo.
+- **[Exemplo com 14 peças reais](exemplo)**: traz páginas, imagens e frases do INEMA, com as respostas de duas rodadas, inclusive as que não passaram.
+- **[Testes do programa](tests/test_kit.py)**: confere se o kit funciona no seu computador, com peças de mentira e sem gastar a sua assinatura.
+
 ---
 
 ## Instalação técnica

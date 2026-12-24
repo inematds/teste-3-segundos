@@ -25,6 +25,26 @@ The kit’s responses are in Portuguese. Translate them for me.
 - That your piece will sell or go viral. The test only tells you whether it’s understandable.
 - That AI can replace a person. It has more patience than people and can read small print even when the image is scaled down. A `NÃO PASSOU` (FAIL) carries more weight than a `PASSOU` (PASS).
 
+## What’s in the kit
+
+This kit helps you find out, before you publish, if someone who's never heard of you can understand your content in 3 seconds. Here’s what you get:
+
+**The main pieces**
+
+- **[3-second cut](kit/olhar.py)**: keeps only what fits in 3 seconds: 4 frames from the video, the scaled-down image, the top of the page, or the first sentence.
+- **[Stranger test](kit/teste.py)**: shows the piece to an AI in a fresh chat, which says what it's about, who it's for, what they get, and what's confusing.
+- **[Comparison with your sentence](kit/teste.py)**: compares what the stranger understood with what you meant and shows what came through, what got lost, and whether it passed.
+- **[Before and after](kit/teste.py)**: tests two versions of the same piece and tells you if the new one got better, got worse, or stayed the same.
+- **[Manual test](kit/__main__.py)**: saves what the stranger sees and the ready-made question, so you can paste them into a fresh chat.
+- **[Computer check](kit/pronto.py)**: checks whether Python and FFmpeg are installed and whether your AI responds, and tells you what's missing.
+
+**What's included**
+
+- **[Instructions for your AI (in Portuguese)](skill/teste-3-segundos/SKILL.md)**: teaches Codex or Claude Code to ask for your sentence, run the test, explain the result, and suggest a fix.
+- **[Playbook](PLAYBOOK.en.md)**: shows how to build the kit from scratch, with ready-made prompts for the AI and a check at every step.
+- **[Example with 14 real pieces](exemplo)**: includes INEMA pages, images, and sentences, with the answers from two rounds, including the ones that failed.
+- **[Program tests](tests/test_kit.py)**: checks whether the kit works on your computer, using dummy pieces and without using up your subscription.
+
 ---
 
 ## Technical setup

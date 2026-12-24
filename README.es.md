@@ -26,6 +26,26 @@ Muéstrame qué entendió la persona que no me conoce, qué la confundió y qué
 - Que la pieza vaya a generar ventas o volverse viral. La prueba solo indica si se entiende.
 - Que la IA sustituya a una persona. Tiene más paciencia que la gente y lee la letra pequeña incluso con la imagen reducida. «NÃO PASSOU» (NO PASÓ) pesa más que «PASSOU» (PASÓ).
 
+## Qué incluye el kit
+
+Este kit te ayuda a descubrir, antes de publicar, si alguien que nunca ha oído hablar de ti entiende tu pieza en 3 segundos. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Recorte de 3 segundos](kit/olhar.py)**: separa lo que cabe en 3 segundos: 4 cuadros del video, la imagen reducida, la parte superior de la página o la primera frase.
+- **[Prueba del desconocido](kit/teste.py)**: le muestra la pieza a una IA en una conversación nueva, que dice de qué se trata, a quién va dirigida, qué se gana y qué resulta confuso.
+- **[Comparación con tu frase](kit/teste.py)**: compara lo que entendió quien vio la pieza por primera vez con lo que quisiste decir y muestra qué quedó claro, qué se perdió y si pasó la prueba.
+- **[Antes y después](kit/teste.py)**: prueba dos versiones de la misma pieza y dice si la nueva mejoró, empeoró o quedó igual.
+- **[Prueba a mano](kit/__main__.py)**: guarda lo que ve quien no conoce la pieza y la pregunta lista, para que la pegues en una conversación nueva.
+- **[Revisión de la computadora](kit/pronto.py)**: revisa si Python y FFmpeg están instalados y si tu IA responde, y te avisa qué falta.
+
+**Qué más incluye**
+
+- **[Instrucciones para tu IA (en portugués)](skill/teste-3-segundos/SKILL.md)**: le enseña a Codex o a Claude Code a pedirte tu frase, hacer la prueba, explicar el resultado y sugerir un arreglo.
+- **[Playbook](PLAYBOOK.es.md)**: muestra cómo armar el kit desde cero, con pedidos listos para la IA y una revisión en cada paso.
+- **[Ejemplo con 14 piezas reales](exemplo)**: trae páginas, imágenes y frases de INEMA, con las respuestas de dos rondas, incluso las que no pasaron la prueba.
+- **[Pruebas del programa](tests/test_kit.py)**: revisa si el kit funciona en tu computadora, con piezas de mentira y sin gastar tu suscripción.
+
 ---
 
 ## Instalación técnica
