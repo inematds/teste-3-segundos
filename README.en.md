@@ -25,6 +25,13 @@ The kit’s responses are in Portuguese. Translate them for me.
 - That your piece will sell or go viral. The test only tells you whether it’s understandable.
 - That AI can replace a person. It has more patience than people and can read small print even when the image is scaled down. A `NÃO PASSOU` (FAIL) carries more weight than a `PASSOU` (PASS).
 
+## How much it costs
+
+The guide and the kit are free. To run a test, you need a Codex or Claude Code subscription; you only need one. The kit doesn’t use an API key or charge per test: each test uses part of your plan’s limit. For the subscription price, check the official website.
+
+- **🧠 AI:** Plays the stranger and compares what it understood with what you meant. It usually takes 2 questions per piece of content with one AI, or 4 with both. Uses your plan’s limit.
+- **⚙️ Software, no AI:** Splits the video into frames, shrinks the image, crops the top of the page or the first sentence, and tallies the before and after. Doesn’t use AI.
+
 ## What’s in the kit
 
 This kit helps you find out, before you publish, if someone who's never heard of you can understand your content in 3 seconds. Here’s what you get:

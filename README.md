@@ -27,6 +27,13 @@ Mostre o que o estranho entendeu, o que confundiu e o que se perdeu. Não mude a
 - Que a peça vai vender ou viralizar. O teste só diz se dá para entender.
 - Que a IA substitui uma pessoa. Ela tem mais paciência que gente e lê letra pequena, mesmo com a imagem reduzida. "Não passou" pesa mais que "passou".
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Para testar, você precisa da assinatura do Codex ou do Claude Code; basta uma. O kit não usa chave de API nem cobra por teste: cada teste gasta o limite do seu plano. O preço da assinatura, confira no site oficial.
+
+- **🧠 IA:** Faz o papel do estranho e compara com o que você quis dizer. Em geral são 2 perguntas por peça com uma IA, ou 4 com as duas. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Separa os quadros do vídeo, reduz a imagem, recorta o topo da página ou a primeira frase e conta o antes e depois. Não gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para você descobrir, antes de publicar, se quem nunca ouviu falar de você entende a sua peça em 3 segundos. Para isso, você recebe:

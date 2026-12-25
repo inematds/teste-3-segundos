@@ -26,6 +26,13 @@ Muéstrame qué entendió la persona que no me conoce, qué la confundió y qué
 - Que la pieza vaya a generar ventas o volverse viral. La prueba solo indica si se entiende.
 - Que la IA sustituya a una persona. Tiene más paciencia que la gente y lee la letra pequeña incluso con la imagen reducida. «NÃO PASSOU» (NO PASÓ) pesa más que «PASSOU» (PASÓ).
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Para probar, necesitas la suscripción de Codex o de Claude Code; basta con una. El kit no usa clave de API ni cobra por prueba: cada prueba gasta el límite de tu plan. El precio de la suscripción, revísalo en el sitio oficial.
+
+- **🧠 IA:** Hace el papel del desconocido y compara con lo que querías decir. En general son 2 preguntas por pieza con una IA, o 4 con las dos. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Separa los cuadros del video, reduce la imagen, recorta la parte superior de la página o la primera frase y cuenta el antes y el después. No gasta IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a descubrir, antes de publicar, si alguien que nunca ha oído hablar de ti entiende tu pieza en 3 segundos. Para eso, recibes lo siguiente:
